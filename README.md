@@ -3,5 +3,5 @@ My notions and write-ups from THM rooms.
 
 ## Rooms
 
-- [Pre-Security](./pre-security/)
+- [Pre Security](./pre-security/)
 - [Jr Penetration Tester](./jr-penetration-tester/)
