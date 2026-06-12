@@ -1,4 +1,4 @@
-## Exercício: Consulta DNS em website.thm com nslookup
+## Exercício Prático: Consulta DNS em website.thm com nslookup
 
 Para estas consultas, utilizei a ferramenta de terminal `nslookup` para investigar as configurações públicas de DNS do domínio do laboratório.
 
