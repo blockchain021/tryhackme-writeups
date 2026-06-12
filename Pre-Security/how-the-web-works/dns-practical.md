@@ -16,7 +16,7 @@ Para estas consultas, utilizei a ferramenta de terminal `nslookup` para investig
   ```text
   website.thm text = "THM{oculto}"
   ```
-* **Aprendizado:** Registros TXT armazenam textos e metadados. Neste ambiente de CTF (Capture The Flag), foi utilizado para esconder a Flag do desafio.
+* **Aprendizado:** Registros TXT armazenam textos e metadados. Neste ambiente de CTF, foi utilizado para esconder a Flag do desafio.
 
 ### 3. Prioridade do registro MX
 * **Comando:** `nslookup -type=MX website.thm`
