@@ -1,4 +1,4 @@
-# HTTP in Detail - Guia de Referência (Tasks 1 a 3)
+# HTTP in Detail - Guia de Referência
 
 ## 1. O Conceito Base
 * **HTTP (HyperText Transfer Protocol):** É o idioma de comunicação. Ele é o "caminhão" que faz a entrega.
@@ -67,3 +67,49 @@ Se os atacantes manipulam as requisições, o meu trabalho na defesa é monitora
 * **Análise de User-Agent:** Muitas ferramentas automatizadas de ataque (como Nmap, Nikto ou SQLmap) deixam suas "assinaturas" no cabeçalho `User-Agent`. Se eu não filtrar isso, o atacante entra pela porta da frente.
 * **Bloqueio de Métodos Inesperados:** Se a minha página é apenas um blog de leitura, não há motivo para o servidor aceitar requisições `PUT` ou `DELETE`. Eu desabilito esses métodos na configuração para reduzir a superfície de ataque.
 * **Rate Limiting no POST:** Se eu notar 50 requisições `POST /login` em 1 minuto vindas da mesma origem, é um ataque de Força Bruta (Brute Force). O WAF deve ser configurado para bloquear temporariamente esse IP.
+  
+---
+
+* ## 5. HTTP Status Codes 
+Sempre que o servidor responde a um *Request*, a primeira linha contém um número de 3 dígitos. Esse é o **Status Code**. Ele te diz imediatamente o resultado do seu pedido.
+
+Eles são divididos em 5 "famílias" (ranges) principais:
+
+| Família | Significado | O que quer dizer na prática? |
+| :--- | :--- | :--- |
+| **1xx** | Informativo | "Recebi o começo do pedido, pode continuar mandando." (Raro de ver no dia a dia). |
+| **2xx** | Sucesso | "Deu tudo certo! Seu pedido foi aceito e concluído." |
+| **3xx** | Redirecionamento | "O que você quer não está mais aqui, vá para esse outro endereço." |
+| **4xx** | Erro do Cliente | "Você fez besteira." (Pediu página que não existe, faltou senha, tentou algo proibido). |
+| **5xx** | Erro do Servidor | "Eu (servidor) fiz besteira ou quebrei." (O erro está na infraestrutura deles). |
+
+---
+
+### Códigos Mais Comuns (Cheat Sheet)
+
+#### Sucesso e Redirecionamento
+* **200 OK:** O clássico. Requisição concluída com sucesso.
+* **201 Created:** Sucesso, e um novo recurso foi criado no banco de dados (ex: conta registrada).
+* **301 Moved Permanently:** Redirecionamento permanente. A página mudou de endereço para sempre.
+* **302 Found:** Redirecionamento temporário. "Vá para esse outro link só por enquanto".
+
+#### Erros (Onde a caçada começa)
+* **400 Bad Request:** Seu pedido estava mal formatado, faltando parâmetros ou corrompido.
+* **401 Unauthorized:** Você precisa fazer login / se autenticar para ver isso.
+* **403 Forbidden:** Você não tem permissão para ver isso, *mesmo se estiver logado* (ex: você é usuário comum tentando acessar painel de Admin).
+* **404 Not Found:** A clássica página não encontrada. O recurso não existe.
+* **405 Method Not Allowed:** Você usou o método HTTP errado (ex: mandou um `GET` num formulário que só aceitava `POST`).
+* **500 Internal Server Error:** O servidor não soube lidar com seu pedido e o código "quebrou" internamente.
+* **503 Service Unavailable:** O servidor caiu, está sobrecarregado ou em manutenção.
+
+---
+
+## Visão Purple Team (Atacante vs Defensor)
+
+**🗡️ Visão Red Team / Pentest:**
+* Achar um **403 Forbidden** é um prato cheio. Significa que o diretório *existe*, só está protegido. O objetivo passa a ser tentar burlar essa proteção (*Bypass*).
+* Causar um **500 Internal Server Error** é uma excelente notícia. Significa que você enviou um dado inesperado (como um caractere estranho num formulário) que o servidor não filtrou, quebrando a aplicação. Muitas vezes esse erro exibe na tela informações sensíveis do banco de dados (o que leva a um *SQL Injection*).
+
+**🛡️ Visão Blue Team:**
+* Uma chuva de erros **404 Not Found** vindo do mesmo IP em questão de segundos é um alerta vermelho. É sinal claro de *Directory Bruteforce* (um atacante rodando ferramentas automatizadas para adivinhar pastas escondidas no seu site).
+* Monitorar picos de erros **500** nos logs é vital. Pode indicar que alguém está testando ativamente os limites da sua aplicação web ou que um ataque de negação de serviço (DoS) está começando a sobrecarregar a infraestrutura.
