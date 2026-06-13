@@ -104,7 +104,7 @@ Eles são divididos em 5 "famílias" (ranges) principais:
 
 ---
 
-**Para Red Team / Pentest:**
+**Para Pentest:**
 * Achar um **403 Forbidden** é um prato cheio. Significa que o diretório *existe*, só está protegido. O objetivo passa a ser tentar burlar essa proteção (*Bypass*).
 * Causar um **500 Internal Server Error** é uma excelente notícia. Significa que você enviou um dado inesperado (como um caractere estranho num formulário) que o servidor não filtrou, quebrando a aplicação. Muitas vezes esse erro exibe na tela informações sensíveis do banco de dados (o que leva a um *SQL Injection*).
 
