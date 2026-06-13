@@ -59,3 +59,11 @@ A maioria dos ataques web consiste em manipular essas requisições legítimas p
 * **SQLi / XSS:** Modificar parâmetros no corpo de um POST ou num GET.
 * **IDOR:** Mudar o número de um ID na URL (de `/user/5` para `/user/6`).
 * O **Burp Suite** existe justamente para interceptar esse fluxo e me permitir alterar um request antes dele chegar no servidor.
+--- 
+## Visão Blue Team (Como eu defendo?)
+Se os atacantes manipulam as requisições, o meu trabalho na defesa é monitorar e filtrar esse tráfego. Eu faço isso analisando os logs do servidor Web (como Apache ou Nginx) ou usando um WAF (Web Application Firewall).
+
+* **Monitoramento de Status Codes:** Se eu vejo um único IP gerando centenas de erros `404 Not Found` em poucos segundos, não é um usuário perdido. É um atacante usando ferramentas (como Gobuster ou Dirb) para mapear meus diretórios ocultos.
+* **Análise de User-Agent:** Muitas ferramentas automatizadas de ataque (como Nmap, Nikto ou SQLmap) deixam suas "assinaturas" no cabeçalho `User-Agent`. Se eu não filtrar isso, o atacante entra pela porta da frente.
+* **Bloqueio de Métodos Inesperados:** Se a minha página é apenas um blog de leitura, não há motivo para o servidor aceitar requisições `PUT` ou `DELETE`. Eu desabilito esses métodos na configuração para reduzir a superfície de ataque.
+* **Rate Limiting no POST:** Se eu notar 50 requisições `POST /login` em 1 minuto vindas da mesma origem, é um ataque de Força Bruta (Brute Force). O WAF deve ser configurado para bloquear temporariamente esse IP.
