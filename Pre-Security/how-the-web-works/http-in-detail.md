@@ -59,7 +59,7 @@ A maioria dos ataques web consiste em manipular essas requisições legítimas p
 * **SQLi / XSS:** Modificar parâmetros no corpo de um POST ou num GET.
 * **IDOR:** Mudar o número de um ID na URL (de `/user/5` para `/user/6`).
 * **Burp Suite** existe justamente para interceptar esse fluxo e me permitir alterar um request antes dele chegar no servidor.
---- 
+  
 ## Para Blue Team 
 Se os atacantes manipulam as requisições, o meu trabalho na defesa é monitorar e filtrar esse tráfego. Eu faço isso analisando os logs do servidor Web (como Apache ou Nginx) ou usando um WAF (Web Application Firewall).
 
