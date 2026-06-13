@@ -77,11 +77,11 @@ Eles são divididos em 5 "famílias" (ranges) principais:
 
 | Família | Significado | O que quer dizer na prática? |
 | :--- | :--- | :--- |
-| **1xx** | Informativo | "Recebi o começo do pedido, pode continuar mandando." (Raro de ver no dia a dia). |
-| **2xx** | Sucesso | "Deu tudo certo! Seu pedido foi aceito e concluído." |
-| **3xx** | Redirecionamento | "O que você quer não está mais aqui, vá para esse outro endereço." |
-| **4xx** | Erro do Cliente | "Você fez besteira." (Pediu página que não existe, faltou senha, tentou algo proibido). |
-| **5xx** | Erro do Servidor | "Eu (servidor) fiz besteira ou quebrei." (O erro está na infraestrutura deles). |
+| **100-199** | Informativo | "Recebi o começo do pedido, pode continuar mandando." (Raro de ver no dia a dia). |
+| **200-299** | Sucesso | "Deu tudo certo! Seu pedido foi aceito e concluído." |
+| **300-399** | Redirecionamento | "O que você quer não está mais aqui, vá para esse outro endereço." |
+| **400-499** | Erro do Cliente | "Você fez besteira." (Pediu página que não existe, faltou senha, tentou algo proibido). |
+| **500-599** | Erro do Servidor | "Eu (servidor) fiz besteira ou quebrei." (O erro está na infraestrutura deles). |
 
 ---
 
