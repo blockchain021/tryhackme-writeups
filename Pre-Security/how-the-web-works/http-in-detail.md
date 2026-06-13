@@ -2,8 +2,8 @@
 
 ## 1. O Conceito Base
 * **HTTP (HyperText Transfer Protocol):** É o idioma de comunicação. Ele é o "caminhão" que faz a entrega.
-* **HTML/CSS/JS:** É o conteúdo real da página. É a "carga" dentro do caminhão.
-* **HTTPS:** É o mesmo protocolo, mas criptografado (o "S" é de Secure). É um caminhão blindado.
+* **HTML/CSS/JS:** É o conteúdo real da página.
+* **HTTPS:** É o mesmo protocolo, mas criptografado (o "S" é de Secure).
 
 > **Nota mental:** O DNS só resolve o IP. Uma vez que tenho o IP, o DNS sai de cena e a conversa HTTP acontece direto entre meu navegador (Cliente) e o Servidor.
 
