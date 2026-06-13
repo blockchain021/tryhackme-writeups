@@ -104,12 +104,10 @@ Eles são divididos em 5 "famílias" (ranges) principais:
 
 ---
 
-## Visão Purple Team (Atacante vs Defensor)
-
-**🗡️ Visão Red Team / Pentest:**
+** Para Red Team / Pentest:**
 * Achar um **403 Forbidden** é um prato cheio. Significa que o diretório *existe*, só está protegido. O objetivo passa a ser tentar burlar essa proteção (*Bypass*).
 * Causar um **500 Internal Server Error** é uma excelente notícia. Significa que você enviou um dado inesperado (como um caractere estranho num formulário) que o servidor não filtrou, quebrando a aplicação. Muitas vezes esse erro exibe na tela informações sensíveis do banco de dados (o que leva a um *SQL Injection*).
 
-**🛡️ Visão Blue Team:**
+** Para Blue Team:**
 * Uma chuva de erros **404 Not Found** vindo do mesmo IP em questão de segundos é um alerta vermelho. É sinal claro de *Directory Bruteforce* (um atacante rodando ferramentas automatizadas para adivinhar pastas escondidas no seu site).
 * Monitorar picos de erros **500** nos logs é vital. Pode indicar que alguém está testando ativamente os limites da sua aplicação web ou que um ataque de negação de serviço (DoS) está começando a sobrecarregar a infraestrutura.
