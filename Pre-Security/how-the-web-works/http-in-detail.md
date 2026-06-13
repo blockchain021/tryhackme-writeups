@@ -60,7 +60,7 @@ A maioria dos ataques web consiste em manipular essas requisições legítimas p
 * **IDOR:** Mudar o número de um ID na URL (de `/user/5` para `/user/6`).
 * O **Burp Suite** existe justamente para interceptar esse fluxo e me permitir alterar um request antes dele chegar no servidor.
 --- 
-## Visão Blue Team (Como eu defendo?)
+## Para Blue Team 
 Se os atacantes manipulam as requisições, o meu trabalho na defesa é monitorar e filtrar esse tráfego. Eu faço isso analisando os logs do servidor Web (como Apache ou Nginx) ou usando um WAF (Web Application Firewall).
 
 * **Monitoramento de Status Codes:** Se eu vejo um único IP gerando centenas de erros `404 Not Found` em poucos segundos, não é um usuário perdido. É um atacante usando ferramentas (como Gobuster ou Dirb) para mapear meus diretórios ocultos.
