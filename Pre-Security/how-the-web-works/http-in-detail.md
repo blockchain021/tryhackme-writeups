@@ -54,7 +54,7 @@ Os métodos definem a minha intenção. O que eu quero que o servidor faça?
    * *Exemplo:* `DELETE /post/5 HTTP/1.1` (Apaga a postagem número 5).
 
 ---
-## Visão Pentest (Por que isso importa?)
+## Para Pentest
 A maioria dos ataques web consiste em manipular essas requisições legítimas para ver como o servidor "quebra".
 * **SQLi / XSS:** Modificar parâmetros no corpo de um POST ou num GET.
 * **IDOR:** Mudar o número de um ID na URL (de `/user/5` para `/user/6`).
