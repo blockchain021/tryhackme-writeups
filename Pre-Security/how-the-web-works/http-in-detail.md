@@ -19,7 +19,7 @@ URL é o endereço completo de um recurso. Exemplo: `http://tryhackme.com:80/vie
 | **Query** | Parâmetros extras passados na URL (`?id=1`). |
 | **Fragment** | Âncora que leva a uma parte específica da página (`#task3`). |
 
-## 3. A Conversa: Request & Response
+## 3. Request & Response
 A web funciona na base de pedido e resposta.
 
 ### A. O meu Request (Requisição)
