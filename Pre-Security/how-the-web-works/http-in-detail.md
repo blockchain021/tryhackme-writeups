@@ -112,3 +112,36 @@ Saber as faixas (200 = sucesso, 400 = erro seu, 500 = erro do servidor)
 **Para Blue Team:**
 * Uma chuva de erros **404 Not Found** vindo do mesmo IP em questão de segundos é um alerta vermelho. É sinal claro de *Directory Bruteforce* (um atacante rodando ferramentas automatizadas para adivinhar pastas escondidas no seu site).
 * Monitorar picos de erros **500** nos logs é vital. Pode indicar que alguém está testando ativamente os limites da sua aplicação web ou que um ataque de negação de serviço (DoS) está começando a sobrecarregar a infraestrutura.
+
+----
+
+## 6. HTTP Headers
+
+Lembra da nossa analogia? Se o HTTP é o caminhão e o HTML é a carga, os **Headers são a nota fiscal colada no vidro**. Eles não são a carga em si, mas dão todas as instruções vitais de como o cliente e o servidor devem lidar com ela. Sem eles, a web moderna simplesmente quebra.
+
+
+### A. Request Headers (O que MEU navegador envia)
+São os metadados secretos que vão junto com o meu pedido para ajudar o servidor a me entregar o que eu quero corretamente.
+
+| Header | Para que serve na prática? |
+| :--- | :--- |
+| **Host** | Diz qual site exato eu quero acessar (vital no HTTP/1.1, pois um único IP de servidor pode hospedar vários sites diferentes). |
+| **User-Agent** | Identifica meu navegador e sistema operacional para que o servidor possa me mandar a versão correta do site (ex: versão mobile ou desktop). |
+| **Content-Length** | O "peso" do meu pedido. Quando envio um formulário (POST), avisa ao servidor quantos dados ele deve esperar receber. |
+| **Accept-Encoding** | Avisa ao servidor: "Ei, meu navegador aceita arquivos compactados". Isso economiza dados e deixa o site mais rápido. |
+| **Cookie** | O meu "crachá VIP". Envia meus dados de sessão antigos para o servidor lembrar de mim (ex: provar que já estou logado). |
+
+### B. Response Headers (O que o SERVIDOR me devolve)
+São as instruções que voltam do servidor ensinando o meu navegador a processar a resposta.
+
+| Header | Para que serve na prática? |
+| :--- | :--- |
+| **Set-Cookie** | O servidor me entregando o crachá: "Pegue esses dados de login e guarde com você para usar nas próximas vezes". |
+| **Cache-Control** | Define por quanto tempo meu navegador pode guardar as imagens e textos daquele site na memória antes de ter que pedir tudo de novo. |
+| **Content-Type** | O rótulo da caixa. Diz ao meu navegador exatamente o que chegou (ex: `text/html`, `image/png`, `application/pdf`) para ele saber como abrir. |
+| **Content-Encoding** | Confirma qual método de compressão foi usado na viagem de volta para o meu navegador descompactar. |
+
+---
+**Para Pentest:** Manipular Headers é o feijão com arroz do Pentest. Usando o *Burp Suite*, eu posso alterar o meu `User-Agent` para enganar o servidor (fingindo ser o Googlebot, por exemplo) para burlar bloqueios. Ou pior: se eu conseguir roubar o texto que está dentro do header `Cookie` de um usuário legítimo, posso colar no meu navegador e virar ele (Session Hijacking).
+
+**Para Blue Team:** Do lado da defesa, analiso esses cabeçalhos nos logs. Configuro o WAF para bloquear requisições que chegam com o `User-Agent` de ferramentas de ataque famosas (como Nmap ou SQLmap). Também adiciono cabeçalhos extras de segurança na resposta para proibir que scripts maliciosos roubem os cookies dos meus usuários.
