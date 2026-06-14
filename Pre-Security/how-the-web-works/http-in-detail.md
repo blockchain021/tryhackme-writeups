@@ -46,12 +46,19 @@ Os métodos definem a minha intenção. O que eu quero que o servidor faça?
 
 1. **GET (Buscar/Ler):** Pede informações. Os dados do meu pedido ficam visíveis na URL.
    * *Exemplo:* `GET /posts HTTP/1.1` (Traz a lista de postagens).
+   * *Dados vão em:* URL → `GET /blog?id=1`
+
 2. **POST (Enviar/Criar):** Envia dados para o servidor de forma oculta no "corpo" da requisição. Não aparece na URL.
    * *Exemplo:* `POST /login HTTP/1.1` (Envia usuário e senha no corpo para logar com segurança).
+   * *Dados vão em:* Body → `username=joao&password=1234`
+
 3. **PUT (Atualizar):** Envia dados para substituir ou atualizar um registro que já existe no servidor.
    * *Exemplo:* `PUT /perfil HTTP/1.1` (Atualiza minha bio do perfil).
+   * *Dados vão em:* Body → `username=admin`
+
 4. **DELETE (Deletar):** Pede para o servidor apagar um recurso específico.
    * *Exemplo:* `DELETE /post/5 HTTP/1.1` (Apaga a postagem número 5).
+   * *Dados vão em:* URL (no próprio path) → `/post/5` já diz o que deletar
 
 ---
 ## Para Pentest
