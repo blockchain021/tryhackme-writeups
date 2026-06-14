@@ -117,11 +117,10 @@ Saber as faixas (200 = sucesso, 400 = erro seu, 500 = erro do servidor)
 
 ## 6. HTTP Headers
 
-Lembra da nossa analogia? Se o HTTP é o caminhão e o HTML é a carga, os **Headers são a nota fiscal colada no vidro**. Eles não são a carga em si, mas dão todas as instruções vitais de como o cliente e o servidor devem lidar com ela. Sem eles, a web moderna simplesmente quebra.
-
-
 ### A. Request Headers (O que MEU navegador envia)
 São os metadados secretos que vão junto com o meu pedido para ajudar o servidor a me entregar o que eu quero corretamente.
+Resumidamente: são informações extras que você envia junto com a requisição pro servidor. Não é obrigatório, mas pode ser bom, pois
+sem eles, a experiência fica bem limitada.
 
 | Header | Para que serve na prática? |
 | :--- | :--- |
