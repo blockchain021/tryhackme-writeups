@@ -83,6 +83,7 @@ Eles são divididos em 5 "famílias" (ranges) principais:
 | **400-499** | Erro do Cliente | "Você fez besteira." (Pediu página que não existe, faltou senha, tentou algo proibido). |
 | **500-599** | Erro do Servidor | "Eu (servidor) fiz besteira ou quebrei." (O erro está na infraestrutura deles). |
 
+Saber as faixas (200 = sucesso, 400 = erro seu, 500 = erro do servidor)
 ---
 
 ### Códigos Mais Comuns (Cheat Sheet)
