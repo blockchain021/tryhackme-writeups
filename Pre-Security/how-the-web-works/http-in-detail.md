@@ -42,7 +42,7 @@ Exemplo prático:
 Nos headers da resposta, o `Content-Type` me avisa qual o formato da carga (ex: `text/html`).
 
 ## 4. HTTP Methods (As Ações)
-Os métodos definem a minha intenção. O que eu quero que o servidor faça?
+Os métodos definem a minha intenção. O que eu quero que o servidor faça
 
 1. **GET (Buscar/Ler):** Pede informações. Os dados do meu pedido ficam visíveis na URL.
    * *Exemplo:* `GET /posts HTTP/1.1` (Traz a lista de postagens).
