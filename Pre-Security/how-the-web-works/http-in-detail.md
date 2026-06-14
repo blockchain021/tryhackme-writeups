@@ -146,4 +146,4 @@ São as instruções que voltam do servidor ensinando o meu navegador a processa
 **Para Blue Team:** Do lado da defesa, analiso esses cabeçalhos nos logs. Configuro o WAF para bloquear requisições que chegam com o `User-Agent` de ferramentas de ataque famosas (como Nmap ou SQLmap). Também adiciono cabeçalhos extras de segurança na resposta para proibir que scripts maliciosos roubem os cookies dos meus usuários.
 ---
 ---
-**[🔥 Clique aqui para ver a resolução prática deste módulo e como forjei as requisições](./http-practical.md)**
+**[🔥 Clique aqui para ver a resolução prática deste módulo e como completei todas as requisições](./http-practical.md)**
