@@ -55,8 +55,8 @@ Como resolvi: Acessei a aplicação vulnerável e utilizei o recurso de inspeç�
     </form>
 ```
 
-Task 5: HTML Injection (Falta de Sanitização)
-Objetivo: Explorar um campo de input vulnerável para exibir um link malicioso direcionado para `http://hacker.com`.
-Como resolvi: A aplicação possuía um formulário que pegava input do usuário e refletia na tela sem nenhuma sanitização ou filtro. Em vez de digitar um texto normal, criei um *payload* usando tags HTML: `<a href="http://hacker.com">http://hacker.com</a>`. 
-Resultado:[HTML_INJ3CTI0Ni]
-Aprendizado: Como o servidor confiou cegamente na minha entrada (regra número 1 de segurança: nunca confie no input do usuário), o navegador interpretou meu texto como código legítimo. Essa é a porta de entrada para ataques de Phishing ou XSS (inserindo a tag `<script>`).
+### Task 5: HTML Injection (Falta de Sanitização)
+* **Objetivo:** Explorar um campo de input vulnerável para exibir um link malicioso direcionado para `http://hacker.com`.
+* **Como resolvi:** A aplicação possuía um formulário que pegava a entrada do usuário e refletia na tela sem nenhuma sanitização ou filtro. Em vez de digitar um texto normal, eu digitei diretamente o código HTML do link: `<a href="http://hacker.com">http://hacker.com</a>`. 
+* **Resultado:** `[HTML_INJ3CTI0Ni]`
+* **Aprendizado:** Como o servidor confiou cegamente no que eu digitei (regra número 1 de segurança: nunca confie no input do usuário), o navegador interpretou meu texto como código legítimo e criou o link na página em vez de apenas mostrar um texto. Essa falha básica é a porta de entrada para ataques de Phishing ou XSS (se eu tivesse tentado inserir uma tag `<script>`, por exemplo).
