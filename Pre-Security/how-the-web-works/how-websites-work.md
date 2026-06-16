@@ -48,7 +48,8 @@ Nesta seção, explorei a interatividade do lado do cliente e como a falta de tr
 
 * **Como resolvi:** Acessei a aplicação vulnerável e utilizei o recurso de inspeção do navegador (CTRL+U / View Page Source). Analisando a estrutura bruta do HTML, encontrei credenciais que foram esquecidas em texto claro (clear-text) pelos desenvolvedores logo abaixo do formulário de login:
 
-```html 
+```
+html 
 <form method="post" id="form" autocomplete="off">
     <div class="form-field">
         <input class="input-text" type="text" name="username" placeholder="Username..">
