@@ -40,8 +40,8 @@ Nesta seção, explorei a interatividade do lado do cliente e como a falta de tr
 
 
 Task 4: Sensitive Data Exposure (Pesquisa direta no Front-End)
-* **Objetivo:** Inspecionar o código-fonte de um site em busca de senhas ocultas.
-* **Como resolvi:** Acessei a aplicação vulnerável e utilizei o recurso de inspeção do navegador (`CTRL+U` / `View Page Source`). Analisando a estrutura bruta do HTML, encontrei credenciais que foram esquecidas em texto claro pelos desenvolvedores logo abaixo do formulário de login:
+Objetivo: Inspecionar o código-fonte de um site em busca de senhas ocultas.
+Como resolvi: Acessei a aplicação vulnerável e utilizei o recurso de inspeção do navegador (`CTRL+U` / `View Page Source`). Analisando a estrutura bruta do HTML, encontrei credenciais que foram esquecidas em texto claro pelos desenvolvedores logo abaixo do formulário de login:
 
 html
 <form method="post" id="form" autocomplete="off">
