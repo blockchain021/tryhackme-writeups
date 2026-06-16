@@ -48,6 +48,7 @@ Nesta seção, explorei a interatividade do lado do cliente e como a falta de tr
 
 * **Como resolvi:** Acessei a aplicação vulnerável e utilizei o recurso de inspeção do navegador (CTRL+U / View Page Source). Analisando a estrutura bruta do HTML, encontrei credenciais que foram esquecidas em texto claro (clear-text) pelos desenvolvedores logo abaixo do formulário de login:
 
+```html 
 <form method="post" id="form" autocomplete="off">
     <div class="form-field">
         <input class="input-text" type="text" name="username" placeholder="Username..">
@@ -58,7 +59,7 @@ Nesta seção, explorei a interatividade do lado do cliente e como a falta de tr
     <button onclick="login()" type="button" class="login">Login</button>
     
     </form>
-
+```
 ### Task 5: HTML Injection (Falta de Sanitização)
 * **Objetivo:** Explorar um campo de input vulnerável para exibir um link malicioso direcionado para `http://hacker.com`.
 * **Como resolvi:** A aplicação possuía um formulário que pegava a entrada do usuário e refletia na tela sem nenhuma sanitização ou filtro. Em vez de digitar um texto normal, eu digitei diretamente o código HTML do link: `<a href="http://hacker.com">http://hacker.com</a>`. 
