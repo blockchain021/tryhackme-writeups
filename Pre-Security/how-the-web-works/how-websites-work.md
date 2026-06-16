@@ -25,7 +25,7 @@ Como o JavaScript roda inteiramente no navegador do usuário (Client-Side), ele 
 ### A. Exposição de Dados Sensíveis (Sensitive Data Exposure)
 Ocorre quando desenvolvedores esquecem informações confidenciais no código de produção. 
 Apertando `CTRL+U` (Exibir Código-Fonte da Página), é possível encontrar comentários HTML que revelam caminhos ocultos, lógica de negócio ou até mesmo senhas:
-```html
+
 
 5. Prática: JavaScript, Exposição de Dados e Injeção
 
@@ -42,7 +42,7 @@ Task 4: Sensitive Data Exposure (Pesquisei direto no Front-End)
 Objetivo: Inspecionar o código-fonte de um site em busca de senhas ocultas.
 Como resolvi: Acessei a aplicação vulnerável e utilizei o recurso de inspeção do navegador (`CTRL+U` / `View Page Source`). Analisando a estrutura bruta do HTML, encontrei credenciais que foram esquecidas em texto claro pelos desenvolvedores logo abaixo do formulário de login:
 
-html
+```html
 <form method="post" id="form" autocomplete="off">
     <div class="form-field">
         <input class="input-text" type="text" name="username" placeholder="Username..">
@@ -53,6 +53,7 @@ html
     <button onclick="login()" type="button" class="login">Login</button>
     
     </form>
+```
 
 Task 5: HTML Injection (Falta de Sanitização)
 Objetivo: Explorar um campo de input vulnerável para exibir um link malicioso direcionado para `http://hacker.com`.
