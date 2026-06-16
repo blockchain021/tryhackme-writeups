@@ -1,0 +1,52 @@
+# TryHackMe: How Websites Work
+
+Neste módulo, explorei a arquitetura básica de como os sites funcionam e fui introduzido aos conceitos fundamentais de segurança em aplicações web, focando em como a má implementação de tecnologias no lado do cliente (Client-Side) pode gerar vulnerabilidades críticas.
+
+## 1. Arquitetura Básica da Web
+
+Quando você visita um site, seu navegador faz uma requisição (Request) a um servidor web. O servidor web é um computador dedicado que processa essa requisição e devolve os dados (Response) para o navegador exibir a página.
+
+Os sites são divididos em dois componentes principais:
+* **Front-End (Client-Side):** É o que o seu navegador renderiza e o que você vê e interage na tela. Construído com HTML (estrutura), CSS (estilo) e JavaScript (interatividade).
+* **Back-End (Server-Side):** É a lógica do servidor, banco de dados e APIs que processam as requisições por trás dos panos.
+
+## 2. JavaScript e os Riscos no Client-Side
+
+JavaScript (JS) é a linguagem que dá vida e comportamento às páginas. Sem ele, a web seria estática. Ele permite coisas como validação de formulários antes do envio ou notificações que aparecem sem recarregar a página inteira.
+
+**Visão Ofensiva (Por que isso importa em segurança?):**
+Como o JavaScript roda inteiramente no navegador do usuário (Client-Side), ele traz riscos inerentes:
+* Qualquer pessoa pode visualizar, pausar e modificar o código JS de uma página.
+* **Bypass de Validação:** Regras de segurança ou filtros feitos *apenas* em JavaScript podem ser facilmente ignorados por um atacante alterando o código no navegador.
+* **XSS (Cross-Site Scripting):** Código JavaScript mal escrito ou sem tratamento adequado de *inputs* pode permitir que um atacante injete scripts maliciosos que serão executados nos navegadores de outros usuários.
+
+## 3. Vulnerabilidades Comuns no Front-End
+
+### A. Exposição de Dados Sensíveis (Sensitive Data Exposure)
+Ocorre quando desenvolvedores esquecem informações confidenciais no código de produção. 
+Apertando `CTRL+U` (Exibir Código-Fonte da Página), é possível encontrar comentários HTML que revelam caminhos ocultos, lógica de negócio ou até mesmo senhas:
+```html
+---
+## 5. Prática: JavaScript, Exposição de Dados e Injeção
+
+Nesta seção, explorei a interatividade do lado do cliente e como a falta de tratamento de dados cria brechas graves de segurança.
+
+### Task 3: Manipulação de DOM com JavaScript
+* **Objetivo 1:** Adicionar um código JS que altera o conteúdo de um elemento HTML para "Hack the Planet".
+* **Como resolvi:** Utilizei a função nativa do JS para manipular o DOM (Document Object Model) da página, inserindo a instrução `document.getElementById("demo").innerHTML = "Hack the Planet";`.
+* **Resultado:** *[Insira a Flag 1 aqui]*
+* **Objetivo 2:** Criar um botão HTML que executa um script ao ser clicado.
+* **Como resolvi:** Adicionei a tag `<button onclick='document.getElementById("demo").innerHTML = "Button Clicked";'>Click Me!</button>`. Ao renderizar o código e clicar no botão, o evento `onclick` disparou e o JavaScript foi executado com sucesso.
+* **Resultado:** *[Insira a Flag 2 aqui]*
+
+### Task 4: Sensitive Data Exposure (A Vida Real do Pentest)
+* **Objetivo:** Inspecionar o código-fonte de um site em busca de senhas ocultas.
+* **Como resolvi:** Acessei a aplicação vulnerável e utilizei o recurso de inspeção do navegador (`CTRL+U` / `View Page Source`). Analisando a estrutura bruta, encontrei credenciais que foram esquecidas em texto claro (clear-text) pelos desenvolvedores. 
+* **Resultado:** *[Insira a Flag da senha aqui]*
+* **Aprendizado:** Na vida real, o primeiro passo de qualquer análise de aplicação web é vasculhar o Client-Side em busca de comentários ou variáveis contendo tokens, chaves de API ou senhas temporárias que permitem acesso a outras partes do sistema.
+
+### Task 5: HTML Injection (Falta de Sanitização)
+* **Objetivo:** Explorar um campo de input vulnerável para exibir um link malicioso direcionado para `http://hacker.com`.
+* **Como resolvi:** A aplicação possuía um formulário que pegava a entrada do usuário e refletia na tela sem nenhuma sanitização ou filtro. Em vez de digitar um texto normal, criei um *payload* usando tags HTML: `<a href="http://hacker.com">Link Malicioso</a>`. 
+* **Resultado:** *[Insira a Flag do HTML Injection aqui]*
+* **Aprendizado:** Como o servidor confiou cegamente na minha entrada (regra número 1 de segurança: *nunca confie no input do usuário*), o navegador interpretou meu texto como código legítimo. Essa é a porta de entrada para ataques de Phishing ou XSS (inserindo a tag `<script>`).
