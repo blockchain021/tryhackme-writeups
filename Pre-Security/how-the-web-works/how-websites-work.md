@@ -26,8 +26,8 @@ Como o JavaScript roda inteiramente no navegador do usuário (Client-Side), ele 
 Ocorre quando desenvolvedores esquecem informações confidenciais no código de produção. 
 Apertando `CTRL+U` (Exibir Código-Fonte da Página), é possível encontrar comentários HTML que revelam caminhos ocultos, lógica de negócio ou até mesmo senhas:
 ```html
----
-## 5. Prática: JavaScript, Exposição de Dados e Injeção
+
+5. Prática: JavaScript, Exposição de Dados e Injeção
 
 Nesta seção, explorei a interatividade do lado do cliente e como a falta de tratamento de dados cria brechas graves de segurança.
 
