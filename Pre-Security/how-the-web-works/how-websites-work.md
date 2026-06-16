@@ -31,15 +31,14 @@ Apertando `CTRL+U` (Exibir Código-Fonte da Página), é possível encontrar com
 
 Nesta seção, explorei a interatividade do lado do cliente e como a falta de tratamento de dados cria brechas graves de segurança.
 
-### Task 3: Manipulação de DOM com JavaScript
+Task 3: Manipulação de DOM com JavaScript
 * **Objetivo 1:** Adicionar um código JS que altera o conteúdo de um elemento HTML para "Hack the Planet".
 * **Como resolvi:** Utilizei a função nativa do JS para manipular o Document Object Model da página, inserindo a instrução `document.getElementById("demo").innerHTML = "Hack the Planet";`.
 * **Resultado:** *JSISFUN*
 * **Objetivo 2:** Criar um botão HTML que executa um script ao ser clicado.
 <button onclick='document.getElementById("demo").innerHTML = "Button Clicked";'>Click Me!</button>`. Ao renderizar o código e clicar no botão, o evento `onclick` disparou e o JavaScript foi executado com sucesso.
 
-
-Task 4: Sensitive Data Exposure (Pesquisa direta no Front-End)
+Task 4: Sensitive Data Exposure (Pesquisei direto no Front-End)
 Objetivo: Inspecionar o código-fonte de um site em busca de senhas ocultas.
 Como resolvi: Acessei a aplicação vulnerável e utilizei o recurso de inspeção do navegador (`CTRL+U` / `View Page Source`). Analisando a estrutura bruta do HTML, encontrei credenciais que foram esquecidas em texto claro pelos desenvolvedores logo abaixo do formulário de login:
 
@@ -55,8 +54,8 @@ html
     
     </form>
 
-### Task 5: HTML Injection (Falta de Sanitização)
-* **Objetivo:** Explorar um campo de input vulnerável para exibir um link malicioso direcionado para `http://hacker.com`.
-* **Como resolvi:** A aplicação possuía um formulário que pegava a entrada do usuário e refletia na tela sem nenhuma sanitização ou filtro. Em vez de digitar um texto normal, criei um *payload* usando tags HTML: `<a href="http://hacker.com">Link Malicioso</a>`. 
-* **Resultado:** *[Insira a Flag do HTML Injection aqui]*
-* **Aprendizado:** Como o servidor confiou cegamente na minha entrada (regra número 1 de segurança: *nunca confie no input do usuário*), o navegador interpretou meu texto como código legítimo. Essa é a porta de entrada para ataques de Phishing ou XSS (inserindo a tag `<script>`).
+Task 5: HTML Injection (Falta de Sanitização)
+Objetivo: Explorar um campo de input vulnerável para exibir um link malicioso direcionado para `http://hacker.com`.
+Como resolvi: A aplicação possuía um formulário que pegava input do usuário e refletia na tela sem nenhuma sanitização ou filtro. Em vez de digitar um texto normal, criei um *payload* usando tags HTML: `<a href="http://hacker.com">http://hacker.com</a>`. 
+Resultado:[HTML_INJ3CTI0Ni]
+Aprendizado: Como o servidor confiou cegamente na minha entrada (regra número 1 de segurança: nunca confie no input do usuário), o navegador interpretou meu texto como código legítimo. Essa é a porta de entrada para ataques de Phishing ou XSS (inserindo a tag `<script>`).
