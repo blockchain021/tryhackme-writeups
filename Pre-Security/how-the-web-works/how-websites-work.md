@@ -39,11 +39,11 @@ Nesta seção, explorei a interatividade do lado do cliente e como a falta de tr
 <button onclick='document.getElementById("demo").innerHTML = "Button Clicked";'>Click Me!</button>`. Ao renderizar o código e clicar no botão, o evento `onclick` disparou e o JavaScript foi executado com sucesso.
 
 
-### Task 4: Sensitive Data Exposure (Pesquisa direta no Front-End)
+Task 4: Sensitive Data Exposure (Pesquisa direta no Front-End)
 * **Objetivo:** Inspecionar o código-fonte de um site em busca de senhas ocultas.
 * **Como resolvi:** Acessei a aplicação vulnerável e utilizei o recurso de inspeção do navegador (`CTRL+U` / `View Page Source`). Analisando a estrutura bruta do HTML, encontrei credenciais que foram esquecidas em texto claro pelos desenvolvedores logo abaixo do formulário de login:
 
-```html
+html
 <form method="post" id="form" autocomplete="off">
     <div class="form-field">
         <input class="input-text" type="text" name="username" placeholder="Username..">
