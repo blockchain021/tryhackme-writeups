@@ -31,7 +31,7 @@ Exemplo prático:
 *Tradução: "Quero buscar (GET) a página inicial (/) usando a comunicação na versão HTTP/1.1".*
 
 Abaixo dessa linha vêm os **Headers** (Cabeçalhos), como o `Host:` (qual site quero) e `User-Agent:` (meu navegador). Uma **linha vazia** no final avisa o servidor que terminei meu pedido.
-
+ddsadsad
 ### B. O Response (Resposta)
 É a devolução do servidor. A primeira linha já me diz se deu certo ou não.
 
