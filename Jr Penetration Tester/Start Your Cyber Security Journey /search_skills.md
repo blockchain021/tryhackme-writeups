@@ -121,6 +121,7 @@ Organizações usam essa pontuação pra **priorizar riscos**, corrigindo primei
 
 <img width="456" height="537" alt="image" src="https://github.com/user-attachments/assets/99024ded-f6f1-4a5d-a754-cadef7d4e960" />
 
+Veja aqui os detalhes sobre: [Análise Técnica de Vulnerabilidades: Do Registro CVE ao Exploit Prático (Estudo de Caso Log4Shell)](log4shell-writeup.md) para entender a falha detalhadamente.
 
 ## **A importância do CVE:**
 
