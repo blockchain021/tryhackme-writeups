@@ -130,6 +130,12 @@ Os identificadores servem como um **ponto de referência** comum entre fornecedo
 Sites como o **ExploitDB** reúnem essas informações junto com **PoCs (Proof of Concepts)** — scripts capazes de **demonstrar na prática** que aquela vulnerabilidade existe e pode ser explorada.
 <img width="2244" height="500" alt="image" src="https://github.com/user-attachments/assets/f87821d7-4828-49de-954c-9a145c072181" />
 
+## Se encaixa como OSINT/Passive Recon
+
+Consultar CVE, CVSS, ExploitDB — tudo isso é Passive Recon/OSINT, pelo mesmo motivo de sempre: você está consultando bases de dados públicas já existentes, sem gerar nenhuma interação direta com o alvo.
+
+- Buscar CVE/CVSS/PoC de uma vulnerabilidade → 100% Passive Recon (você só está pesquisando informação pública)
+- Executar o PoC (o exploit) contra o alvo de verdade → isso já vira Active Recon (ou até "exploitation", uma fase seguinte), porque aí sim você está gerando tráfego direto e interagindo com o sistema do alvo
 
 # 5 Technical Documentation (MAN)
 
