@@ -72,6 +72,23 @@ Passive Recon. ## **(essa informação será mudada de lugar a longo prazo)** ##
 
 # 3 VírusTotal
 
+O VirusTotal reúne resultados de mais de 70 mecanismos de antivírus e scanners de sites em uma única interface
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/ab277956-78ae-4778-8e98-027f69c95bb0" />
+
+#### Resumindo o que ele faz: 
+
+Podemos submeter 4 tipos de coisa: 
+- **Arquivo** (upload direto)
+- **URL** (link suspeito)
+- **Domínio**
+- **Hash de arquivo** (uma "impressão digital" única do arquivo, tipo MD5/SHA256 — isso é útil quando você não quer/pode upar o arquivo inteiro, só verificar se aquele hash específico já foi visto antes)
+
+Apesar disso, não é uma interface para ser usada como muleta. O porquê:
+1. **Falsos positivos** → às vezes um arquivo legítimo é marcado como malicioso por engines mais "paranoicas" ou por heurística ruim
+2. **Falsos negativos** → malware novo ou muito bem ofuscado pode passar batido por todas as engines, especialmente ameaças "zero-day" que ninguém documentou ainda
+3. **Não é definitivo, é um "consenso"** → como o próprio texto do THM disse, é uma general consensus (consenso geral), não uma verdade absoluta. Se 2 de 70 engines marcarem como malicioso, pode ser falso positivo. Se 60 de 70 marcarem, é bem mais confiável que seja malicioso de fato.
+
 # 4 Vunerabilites Databases (CVE)
 
 # 5 Technical Documentation (MAN)
