@@ -16,7 +16,7 @@
 ## Shodan Filtros e Exemplos
 
 **country:IE**
->IE< é o código de país ISO 3166-1 alpha-2 para Ireland (Irlanda). Cada país tem um código de 2 letras padronizado internacionalmente:
+>IE é o código de país ISO 3166-1 alpha-2 para Ireland (Irlanda). Cada país tem um código de 2 letras padronizado internacionalmente:
 >- US = Estados Unidos
 >- BR = Brasil
 >- IE = Irlanda
