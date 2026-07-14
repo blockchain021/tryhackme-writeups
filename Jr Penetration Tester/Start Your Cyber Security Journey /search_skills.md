@@ -15,7 +15,8 @@
 
 A definicação mais correta seria: **O shodan é um motor de busca (assim como Google, DuckDuckGo, Bing, Yahoo e etc) para buscar dispositivos conectados à internet**, e o **>IoT<** é só uma fatia desse universo, não quer dizer que seja apenas IoT. 
 
-<samp>IMPORTANT</samp> O Shodan deve ser usado na fase de **Passive Recon / Passive Information Gathering**, 
+[!CAUTION]
+IMPORTANT O Shodan deve ser usado na fase de **Passive Recon / Passive Information Gathering**, 
 mesmo que pareça "ativo" por mostrar portas e serviços abertos. Isso porque, ao usar 
 o Shodan, você está consultando um **banco de dados de terceiros** que já fez o scan 
 anteriormente — o tráfego nunca sai da sua máquina em direção ao alvo diretamente.
