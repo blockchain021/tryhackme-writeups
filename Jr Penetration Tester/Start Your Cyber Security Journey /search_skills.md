@@ -16,8 +16,7 @@
 ## Shodan Filtros e Exemplos
 
 **country:IE**
-IE é o código de país ISO 3166-1 alpha-2 para Ireland (Irlanda). Cada país tem um código de 2 letras padronizado internacionalmente:
-
+>IE< é o código de país ISO 3166-1 alpha-2 para Ireland (Irlanda). Cada país tem um código de 2 letras padronizado internacionalmente:
 - US = Estados Unidos
 - BR = Brasil
 - IE = Irlanda
@@ -31,10 +30,14 @@ IE é o código de país ISO 3166-1 alpha-2 para Ireland (Irlanda). Cada país t
 Quando você usa **hostname:empresa.com** no Shodan, você tá buscando por tudo relacionado àquele domínio — incluindo o domínio raiz e possíveis subdomínios que o Shodan tenha indexado.
 Então sim: usar hostname: = buscar pelo domínio da empresa, é exatamente essa a ideia.
 
+- **org**
+Refere-se à organização dona daquele range de IP — ou seja, a empresa/entidade que "possui" aqueles endereços IP. Isso geralmente é registrado num identificador chamado ASN (Autonomous System Number).
 
+No exemplo, AS7224 é o ASN da Amazon Web Services. Ou seja, se você buscar org:"Amazon Web Services" ou usar o ASN diretamente, o Shodan te retorna apenas dispositivos/servidores hospedados dentro da infraestrutura da AWS.
+
+  Isso é super útil em pentest porque, se você tá investigando uma empresa que hospeda tudo na AWS, você consegue escopar a busca só pra dentro dos ranges de IP daquele provedor específico (embora isso ainda inclua outros clientes da AWS, então você combinaria com outros filtros pra refinar mais, tipo hostname).
 
 A definicação mais correta seria: **O shodan é um motor de busca (assim como Google, DuckDuckGo, Bing, Yahoo e etc) para buscar dispositivos conectados à internet**, e o **>IoT<** é só uma fatia desse universo, não quer dizer que seja apenas IoT. 
-
 
 ##**IMPORTANT**## O Shodan deve ser usado na fase de **Passive Recon / Passive Information Gathering**, 
 mesmo que pareça "ativo" por mostrar portas e serviços abertos. Isso porque, ao usar 
