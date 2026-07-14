@@ -22,6 +22,30 @@ anteriormente — o tráfego nunca sai da sua máquina em direção ao alvo dire
 
 **Fluxo de uma consulta no Shodan:**
 
+Você → Shodan (banco de dados já indexado) → resultado
+
+**Fluxo de Active Recon (ex: Nmap direto no alvo):**
+Você → Alvo diretamente → resultado
+
+### Casos de uso práticos:
+
+- Descobrir serviços/portas expostos de um alvo **sem gerar tráfego direto** nele
+- Encontrar dispositivos esquecidos ou "shadow IT" (infraestrutura que a empresa nem 
+  sabe que está exposta)
+- Identificar sistemas desatualizados ou vulneráveis pelo banner do serviço 
+  (versão de software, por exemplo)
+- Mapear a superfície de ataque de um alvo antes de partir pra active recon
+- Buscar por vazamentos de configuração (bancos de dados sem autenticação, 
+  paineis administrativos expostos, etc.)
+
+### Por que classificar como Passive e não Active:
+
+O que define passive vs active **não é o tipo de informação encontrada**, e sim 
+**como ela foi obtida**. Como quem gerou o tráfego pro alvo foi o crawler do Shodan 
+(não você, e não em tempo real), o alvo não tem como saber que você fez aquela 
+consulta — não fica log, não fica rastro. Isso é a característica central de 
+Passive Recon.
+
 # 3 VírusTotal
 
 # 4 Vunerabilites Databases (CVE)
