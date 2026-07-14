@@ -27,11 +27,11 @@
 >É a porta específica. O exemplo deles foi port:22, que é a porta padrão do SSH (acesso remoto/administração de servidores) — não é HTTP/HTTPS nesse caso. Mas sim, poderia ser port:80, port:443, port:21 (FTP), etc.
 
 - **hostname**
-Quando você usa **hostname:empresa.com** no Shodan, você tá buscando por tudo relacionado àquele domínio — incluindo o domínio raiz e possíveis subdomínios que o Shodan tenha indexado.
+>Quando você usa **hostname:empresa.com** no Shodan, você tá buscando por tudo relacionado àquele domínio — incluindo o domínio raiz e possíveis subdomínios que o Shodan tenha indexado.
 Então sim: usar hostname: = buscar pelo domínio da empresa, é exatamente essa a ideia.
 
 - **org**
-Refere-se à organização dona daquele range de IP — ou seja, a empresa/entidade que "possui" aqueles endereços IP. Isso geralmente é registrado num identificador chamado ASN (Autonomous System Number).
+>Refere-se à organização dona daquele range de IP — ou seja, a empresa/entidade que "possui" aqueles endereços IP. Isso geralmente é registrado num identificador chamado ASN (Autonomous System Number).
 
 No exemplo, AS7224 é o ASN da Amazon Web Services. Ou seja, se você buscar org:"Amazon Web Services" ou usar o ASN diretamente, o Shodan te retorna apenas dispositivos/servidores hospedados dentro da infraestrutura da AWS.
 
