@@ -17,11 +17,11 @@
 
 **country:IE**
 >IE< é o código de país ISO 3166-1 alpha-2 para Ireland (Irlanda). Cada país tem um código de 2 letras padronizado internacionalmente:
-- US = Estados Unidos
-- BR = Brasil
-- IE = Irlanda
-- GB = Reino Unido
-- DE = Alemanha
+>- US = Estados Unidos
+>- BR = Brasil
+>- IE = Irlanda
+>- GB = Reino Unido
+>- DE = Alemanha
 
 - **port**
 >É a porta específica. O exemplo deles foi port:22, que é a porta padrão do SSH (acesso remoto/administração de servidores) — não é HTTP/HTTPS nesse caso. Mas sim, poderia ser port:80, port:443, port:21 (FTP), etc.
