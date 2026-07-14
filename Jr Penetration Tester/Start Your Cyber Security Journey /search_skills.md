@@ -101,7 +101,7 @@ Apesar disso, não é uma interface para ser usada como muleta. O porquê:
 
 **O CVE (Common Vulnerabilites and Exposures)** é descrito como o mais próximo que a indústria tem de um **"dicionário universal"** de v**ulnerabilidades conhecidas. **
 
-<img width="1954" height="1247" alt="image" src="https://github.com/user-attachments/assets/2afbf9a1-fe3c-4d8a-a9c0-535e2b488026" />
+<img width="768" height="1024" alt="image" src="https://github.com/user-attachments/assets/2afbf9a1-fe3c-4d8a-a9c0-535e2b488026" />
 
 **Formato do Identificador:**
 
