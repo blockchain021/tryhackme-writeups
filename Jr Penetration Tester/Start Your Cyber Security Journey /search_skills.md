@@ -24,7 +24,7 @@
 - DE = Alemanha
 
 - **port**
->É a porta específica<. O exemplo deles foi port:22, que é a porta padrão do SSH (acesso remoto/administração de servidores) — não é HTTP/HTTPS nesse caso. Mas sim, poderia ser port:80, port:443, port:21 (FTP), etc.
+>É a porta específica. O exemplo deles foi port:22, que é a porta padrão do SSH (acesso remoto/administração de servidores) — não é HTTP/HTTPS nesse caso. Mas sim, poderia ser port:80, port:443, port:21 (FTP), etc.
 
 - **hostname**
 Quando você usa **hostname:empresa.com** no Shodan, você tá buscando por tudo relacionado àquele domínio — incluindo o domínio raiz e possíveis subdomínios que o Shodan tenha indexado.
