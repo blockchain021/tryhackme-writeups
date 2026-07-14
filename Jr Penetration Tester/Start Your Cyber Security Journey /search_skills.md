@@ -44,7 +44,7 @@ O que define passive vs active **não é o tipo de informação encontrada**, e 
 **como ela foi obtida**. Como quem gerou o tráfego pro alvo foi o crawler do Shodan 
 (não você, e não em tempo real), o alvo não tem como saber que você fez aquela 
 consulta — não fica log, não fica rastro. Isso é a característica central de 
-Passive Recon.
+Passive Recon. <span style="color:red;" **(essa informação será mudada de lugar a longo prazo)** </span>
 
 # 3 VírusTotal
 
