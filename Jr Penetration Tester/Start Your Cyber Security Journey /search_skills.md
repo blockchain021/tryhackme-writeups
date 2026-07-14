@@ -35,7 +35,7 @@ Então sim: usar hostname: = buscar pelo domínio da empresa, é exatamente essa
 
 No exemplo, AS7224 é o ASN da Amazon Web Services. Ou seja, se você buscar org:"Amazon Web Services" ou usar o ASN diretamente, o Shodan te retorna apenas dispositivos/servidores hospedados dentro da infraestrutura da AWS.
 
-  Isso é super útil em pentest porque, se você tá investigando uma empresa que hospeda tudo na AWS, você consegue escopar a busca só pra dentro dos ranges de IP daquele provedor específico (embora isso ainda inclua outros clientes da AWS, então você combinaria com outros filtros pra refinar mais, tipo hostname).
+  Isso é super útil em pentest porque, se você tá investigando uma empresa que hospeda tudo na AWS, você consegue escopar a busca só pra dentro dos ranges de IP daquele provedor específico (embora isso ainda inclua outros clientes da AWS, então você combinaria com outros filtros pra refinar mais, tipo hostname).<
 
 A definicação mais correta seria: **O shodan é um motor de busca (assim como Google, DuckDuckGo, Bing, Yahoo e etc) para buscar dispositivos conectados à internet**, e o **>IoT<** é só uma fatia desse universo, não quer dizer que seja apenas IoT. 
 
