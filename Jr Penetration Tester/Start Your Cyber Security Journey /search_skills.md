@@ -89,6 +89,14 @@ Apesar disso, não é uma interface para ser usada como muleta. O porquê:
 2. **Falsos negativos** → malware novo ou muito bem ofuscado pode passar batido por todas as engines, especialmente ameaças "zero-day" que ninguém documentou ainda
 3. **Não é definitivo, é um "consenso"** → como o próprio texto do THM disse, é uma general consensus (consenso geral), não uma verdade absoluta. Se 2 de 70 engines marcarem como malicioso, pode ser falso positivo. Se 60 de 70 marcarem, é bem mais confiável que seja malicioso de fato.
 
+## Onde ele se encaixa no OSINT/Passive Recon:
+
+- Sim, é Passive Recon também — você está consultando um banco de dados/serviço de terceiros (assim como o Shodan), sem interagir diretamente com o "alvo" (seja lá o arquivo, domínio ou URL que você tá analisando).
+  
+- Um detalhe interessante: o VirusTotal é usado tanto em contexto ofensivo (pentest — verificar se um domínio/IP do alvo já foi flagado como malicioso, por exemplo) quanto em contexto defensivo/blue team (analisar um arquivo suspeito recebido por e-mail antes de abrir, verificar um link de phishing, etc.). É uma ferramenta bem versátil nesse sentido.
+
+- Curiosidade: quando você submete um arquivo pro VirusTotal, ele fica público no banco de dados deles (outras pessoas podem ver que aquele hash foi submetido). Por isso, em pentest profissional, muita gente evita subir arquivos sensíveis/proprietários diretamente lá — prefere calcular o hash localmente e buscar só pelo hash, sem upar o arquivo em si. Isso evita vazar informação sobre arquivos internos de uma empresa-alvo (ou até vazar seu próprio payload de teste, alertando o alvo).
+
 # 4 Vunerabilites Databases (CVE)
 
 # 5 Technical Documentation (MAN)
