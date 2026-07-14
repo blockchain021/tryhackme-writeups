@@ -25,9 +25,10 @@ IE é o código de país ISO 3166-1 alpha-2 para Ireland (Irlanda). Cada país t
 - DE = Alemanha
 
 - **port**
- É a porta específica. O exemplo deles foi port:22, que é a porta padrão do SSH (acesso remoto/administração de servidores) — não é HTTP/HTTPS nesse caso. Mas sim, poderia ser port:80, port:443, port:21 (FTP), etc.
+É a porta específica. O exemplo deles foi port:22, que é a porta padrão do SSH (acesso remoto/administração de servidores) — não é HTTP/HTTPS nesse caso. Mas sim, poderia ser port:80, port:443, port:21 (FTP), etc.
+
 - **hostname**
-- quando você usa hostname:empresa.com no Shodan, você tá buscando por tudo relacionado àquele domínio — incluindo o domínio raiz e possíveis subdomínios que o Shodan tenha indexado.
+Quando você usa **hostname:empresa.com** no Shodan, você tá buscando por tudo relacionado àquele domínio — incluindo o domínio raiz e possíveis subdomínios que o Shodan tenha indexado.
 Então sim: usar hostname: = buscar pelo domínio da empresa, é exatamente essa a ideia.
 
 
