@@ -18,12 +18,13 @@ A definicação mais correta seria: **O shodan é um motor de busca (assim como 
 Boa! Aqui vai uma sugestão de seção "Quando usar" pro seu markdown, no mesmo estilo que você já vem usando:
 markdown## Quando usar
 
-IMPORTANT O Shodan deve ser usado na fase de **Passive Recon / Passive Information Gathering**, 
+IMPORTANT: O Shodan deve ser usado na fase de **Passive Recon / Passive Information Gathering**, 
 mesmo que pareça "ativo" por mostrar portas e serviços abertos. Isso porque, ao usar 
 o Shodan, você está consultando um **banco de dados de terceiros** que já fez o scan 
 anteriormente — o tráfego nunca sai da sua máquina em direção ao alvo diretamente.
 
 **Fluxo de uma consulta no Shodan:**
+
 # 3 VírusTotal
 
 # 4 Vunerabilites Databases (CVE)
