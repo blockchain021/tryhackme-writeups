@@ -121,7 +121,8 @@ Organizações usam essa pontuação pra **priorizar riscos**, corrigindo primei
 
 <img width="456" height="537" alt="image" src="https://github.com/user-attachments/assets/99024ded-f6f1-4a5d-a754-cadef7d4e960" />
 
-**A importância do CVE:**
+
+## **A importância do CVE:**
 
 Os identificadores servem como um **ponto de referência** comum entre fornecedores, pesquisadores, ferramentas de segurança e documentação — garantindo que todo mundo, ao discutir uma vulnerabilidade, esteja falando exatamente da **mesma coisa.**
 
