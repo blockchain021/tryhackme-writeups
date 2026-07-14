@@ -99,6 +99,35 @@ Apesar disso, não é uma interface para ser usada como muleta. O porquê:
 
 # 4 Vunerabilites Databases (CVE)
 
+**O CVE (Common Vulnerabilites and Exposures)** é descrito como o mais próximo que a indústria tem de um **"dicionário universal"** de v**ulnerabilidades conhecidas. **
+
+<img width="1954" height="1247" alt="image" src="https://github.com/user-attachments/assets/2afbf9a1-fe3c-4d8a-a9c0-535e2b488026" />
+
+**Formato do Identificador:**
+
+Cada vulnerabilidade confirmada recebe um ID único no formato **CVE-ANO-NÚMERO**, como no exemplo dado: **CVE-2025-55182**.
+
+**Apelidos (monikers):**
+Se a vulnerabilidade for impactante o suficiente, ela pode ganhar um nome próprio além do código — o texto cita como exemplos Heartbleed, React2Shell e Log4Shell.
+
+**CVSS (a pontuação):**
+Essas vulnerabilidades recebem uma nota (CVSS) baseada em fatores como:
+
+**Impact (Impacto)** → que estrago a vulnerabilidade pode causar
+**Complexity (Complexidade)** → se é fácil ou difícil de explorar
+**Availability (Disponibilidade)** → qual a probabilidade de alguém conseguir explorar
+
+Organizações usam essa pontuação pra **priorizar riscos**, corrigindo primeiro o que tem nota mais alta.
+
+**A importância do CVE: **
+
+Os identificadores servem como um **ponto de referência** comum entre fornecedores, pesquisadores, ferramentas de segurança e documentação — garantindo que todo mundo, ao discutir uma vulnerabilidade, esteja falando exatamente da **mesma coisa.**
+
+**ExploitDB:**
+Sites como o **ExploitDB** reúnem essas informações junto com **PoCs (Proof of Concepts)** — scripts capazes de **demonstrar na prática** que aquela vulnerabilidade existe e pode ser explorada.
+<img width="2244" height="500" alt="image" src="https://github.com/user-attachments/assets/f87821d7-4828-49de-954c-9a145c072181" />
+
+
 # 5 Technical Documentation (MAN)
 
 # 6 GitHub
