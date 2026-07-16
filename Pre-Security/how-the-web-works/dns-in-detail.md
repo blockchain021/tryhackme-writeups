@@ -1,9 +1,16 @@
 # DNS (Domain Name System) - Guia de Referência
 
 ## 1. Conceito Fundamental
-O DNS funciona como a "tradudor" da Internet, traduzindo nomes legíveis (ex: tryhackme.com) para endereços IP (ex: 104.26.10.229), endereço esse que se você botar na aba da URL, vai ser a mesma coisa que escrever (tryhackme.com), porém, para facilidade no dia a dia, podemos apenas escrever os nomes legíveis que da certo.
+- DNS = Domain Name System, é o sistema que traduz nomes (tryhackme.com) em endereços IP, nesse caso (104.26.10.229).
+Você digita a URL, e antes de qualquer coisa acontecer com o servidor web, existe uma consulta a um servidor DNS pra descobrir o IP correspondente àquele domínio.
+- Esse processo é super rápido (geralmente na casa de milissegundos, e ainda tem cache pra acelerar mais).
 
 > **Nota:** Não oferece anonimato ou bypass de geobloqueio por padrão.
+
+1. Fase de resolução DNS — o navegador pergunta "qual é o IP de google.com?", o servidor DNS responde o IP, e essa "conversa" com o DNS termina ali.
+2. Fase de requisição web (HTTP/HTTPS) — só depois disso o navegador abre uma conexão diretamente com o servidor que tem aquele IP, e aí sim baixa o HTML, CSS, JS, etc.
+
+O DNS não intercepta nem participa da troca de dados em si — ele só entrega o IP e "sai de cena". É mais preciso dizer que ele fica antes da requisição web, não no meio dela. "No meio" dá a entender que ele continua ali atuando durante o tráfego, tipo um proxy, e não é isso que acontece.
 
 ## 2. Hierarquia de Domínios
 * **TLD (Top-Level Domain):** A última parte (.com, .org, .br).
