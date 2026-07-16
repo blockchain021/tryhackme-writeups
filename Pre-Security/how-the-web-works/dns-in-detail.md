@@ -1,7 +1,7 @@
 # DNS (Domain Name System) - Guia de Referência
 
 ## 1. Conceito Fundamental
-O DNS funciona como a "tradudor" da Internet, traduzindo nomes legíveis (ex: tryhackme.com) para endereços IP (ex: 104.26.10.229).
+O DNS funciona como a "tradudor" da Internet, traduzindo nomes legíveis (ex: tryhackme.com) para endereços IP (ex: 104.26.10.229), endereço esse que se você botar na aba da URL, vai ser a mesma coisa que escrever (tryhackme.com), porém, para facilidade no dia a dia, podemos apenas escrever os nomes legíveis que da certo.
 
 > **Nota:** Não oferece anonimato ou bypass de geobloqueio por padrão.
 
