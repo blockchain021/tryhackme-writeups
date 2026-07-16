@@ -12,10 +12,10 @@ Para estas consultas, utilizei a ferramenta de terminal `nslookup` para investig
 
 * OBS: O CNAME normalmente aparece em subdomínios, e principalmente quando esse subdomínio depende de outro serviço/infraestrutura que não é a hospedagem principal do site. Alguns exemplos reais:
 
-- www.loja.com → CNAME → loja.com (comum, pra não precisar repetir o IP em dois lugares — se o IP mudar, só atualiza o A do domínio raiz)
-- mail.loja.com → CNAME → apontando pra um serviço de e-mail terceirizado (tipo Zoho, Google Workspace)
-- blog.loja.com → CNAME → serviço de blog terceirizado (Wix, Medium)
-- cdn.loja.com → CNAME → um serviço de CDN (Cloudflare, Cloudfront)
+- www.loja.com → CNAME → loja.com **(comum, pra não precisar repetir o IP em dois lugares — se o IP mudar, só atualiza o A do domínio raiz)**
+- mail.loja.com → CNAME → apontando pra um serviço de **e-mail terceirizado** (tipo Zoho, Google Workspace)
+- blog.loja.com → CNAME → serviço de **blog terceirizado** (Wix, Medium)
+- cdn.loja.com → CNAME → um serviço de **CDN (Cloudflare, Cloudfront)**
 Verificações de certificado SSL (Let's Encrypt, por exemplo) às vezes pedem um CNAME temporário também.
 
 ### 2. TXT record de website.thm
