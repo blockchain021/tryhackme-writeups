@@ -1,7 +1,7 @@
 # DNS (Domain Name System) - Guia de Referência
 
 ## 1. Conceito Fundamental
-- DNS = Domain Name System, é o sistema que traduz nomes (tryhackme.com) em endereços IP, nesse caso (104.26.10.229).
+- DNS = Domain Name System, é o sistema que traduz nomes (ex= tryhackme.com) em endereços IP, nesse caso (ex= 104.26.10.229).
 Você digita a URL, e antes de qualquer coisa acontecer com o servidor web, existe uma consulta a um servidor DNS pra descobrir o IP correspondente àquele domínio.
 - Esse processo é super rápido (geralmente na casa de milissegundos, e ainda tem cache pra acelerar mais).
 
