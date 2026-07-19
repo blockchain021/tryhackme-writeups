@@ -8,4 +8,4 @@ My notions and write-ups from THM rooms.
 
 ## Files
 
-- [OhSINT](/OhSINT/)
+- [OhSINT](/OhSINT.md/)
