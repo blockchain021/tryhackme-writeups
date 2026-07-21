@@ -213,17 +213,22 @@ O que acontece:
 
 > O crawler entende hierarquia de pastas — bloqueando uma subpasta, a pasta pai continua acessível.
 
-/not-a-secret/          ✅ indexado
-/not-a-secret/arquivo   ✅ indexado
-/not-a-secret/but-this-is/   ❌ bloqueado
+- /not-a-secret/          ✅ indexado
+- /not-a-secret/arquivo   ✅ indexado
+- /not-a-secret/but-this-is/   ❌ bloqueado
 
 <img width="327" height="143" alt="image" src="https://github.com/user-attachments/assets/d270646e-14f2-4b3e-8623-b2dd3056362e" />
 
 User-agent: Googlebot
+
 Allow: /
 
+-----
+
 User-agent: msnbot
+
 Disallow: /
+
 O que acontece:
 
 **Googlebot** → pode indexar tudo ✅
