@@ -43,4 +43,4 @@ Quando você digita uma URL, o processo segue esta ordem até encontrar o servid
 ## Dicas de Estudo/Exploração
 * *Ferramentas úteis:* `dig`, `nslookup`, `host`.
 * *Conceito de Segurança:* DNS envenenado (Cache Poisoning) ou enumeração de subdomínios (crucial para o seu aprendizado em Pre-Security/Pentest).
-* Conteúdo mais profundo de `dig` & `nslookup` em [Módulo de Passive Recon](Jr%20Penetration%20Tester/Network%20Reconnaissance/Passive%20Recon.md) seguido de resolução de ROOM
+* Conteúdo mais profundo de `dig` & `nslookup` em [Módulo-de-Passive-Recon](/Jr%20Penetration%20Tester/Network%20Reconnaissance/Passive%20Recon.md) seguido de resolução de ROOM
