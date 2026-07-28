@@ -14,4 +14,4 @@ My notions and write-ups from THM rooms.
 ----
 # Rooms utilizadas na pacific
 
-- [Vulnerabilities 101](Vulnerabilities%101.md)
+- [Vulnerabilities 101](./Vulnerabilities%20101.md)
