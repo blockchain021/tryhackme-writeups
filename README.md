@@ -1,4 +1,4 @@
-# tryhackme-writeups
+# Tryhackme-writeups
 My notions and write-ups from THM rooms.
 
 ## Rooms
@@ -10,3 +10,8 @@ My notions and write-ups from THM rooms.
 
 - [OhSINT](/OhSINT.md/)
 - [Google-Dorking](/Google-Dorking.md/)
+
+----
+# Rooms utilizadas na pacific
+
+- [Vulnerabilities 101](/Vulnerabilities%101.md/)
