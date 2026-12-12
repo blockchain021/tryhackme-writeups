@@ -3,13 +3,13 @@ My notions and write-ups from THM rooms.
 
 ## Rooms
 
-- [Pre-Security](./pre-security/)
-- [Jr Penetration Tester](./jr-penetration-tester/)
+- [Pre-Security](./Pre-Security/)
+- [Jr Penetration Tester](./Jr%20Penetration%20Tester/)
 
 ## Files
 
-- [OhSINT](/OhSINT.md/)
-- [Google-Dorking](/Google-Dorking.md/)
+- [OhSINT](./OhSINT.md)
+- [Google-Dorking](./Google-Dorking.md)
 
 ----
 # Rooms utilizadas na pacific
