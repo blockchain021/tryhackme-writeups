@@ -22,7 +22,7 @@ Como o alvo nunca sabe que você está pesquisando sobre ele, o Google Dorking �
 
 ## **Primeiro fluxo - passo a passo**
 
-<img width="671" height="260" alt="image" src="https://github.com/user-attachments/assets/3fadc695-ff65-4c2e-9dac-78ebeb6e72ac" />
+
 
 ## Como eles descobrem conteúdo?
 1. Pure Discovery
@@ -44,7 +44,7 @@ Tudo que o crawler indexou fica guardado — **inclusive conteúdo sensível** q
 
 # Continuação do fluxo anterior — agora do lado do usuário pesquisando:
 
-<img width="675" height="358" alt="image" src="https://github.com/user-attachments/assets/34afaa48-231e-4ecb-8f45-1db583d2750f" />
+
 
 ## O ponto principal
 
@@ -82,7 +82,7 @@ Agora qualquer pessoa no mundo pode achar via Google
 
 > E se anotherwebsite.com tiver um painel de admin exposto, arquivos sensíveis, câmeras abertas — tudo isso agora é encontrável pelo Google Dorking, mesmo que o dono jure que "ninguém sabe que esse site existe".
 
-<img width="421" height="341" alt="image" src="https://github.com/user-attachments/assets/9de639b8-b10b-4b09-810b-77c01f440756" />
+
 
 -----
 
@@ -128,8 +128,8 @@ Funciona como um **sistema de pontuação** — quanto mais pontos, **mais alto 
 
 - Os algoritmos são **secretos** — Google não revela exatamente como pontua
 - Mas você pode **pagar** pra aparecer primeiro — links patrocinados (**Com Google ADS**)
-- Existem ferramentas que analisam o SEO do seu site — a imagem mostra o Google **PageSpeed**
-<img width="1258" height="308" alt="image" src="https://github.com/user-attachments/assets/3ab10222-d6dd-47b6-ad2e-7df3ea2db8ef" />
+- Existem ferramentas que analisam o SEO do seu site — por exemplo, o Google **PageSpeed**
+
 
 > Sites mal otimizados, esquecidos ou mal configurados podem **ter conteúdo sensível indexado** que nunca apareceria numa busca normal — mas com os operadores certos do Google Dorking, a gente encontra.
 
@@ -169,7 +169,12 @@ site.com/robots.txt  →  lista de páginas "proibidas"
 
 # Beepboop - Robots.txt - Explicação do arquivo
 
-<img width="451" height="118" alt="image" src="https://github.com/user-attachments/assets/6d4ca303-1c16-422f-b7ea-fd0a97d850bb" />
+```
+User-agent: *
+Allow: /
+
+Sitemap: http://mywebsite.com/sitemap.xml
+```
 
 **Linha por linha**
 User-agent:``*`` 
@@ -203,7 +208,13 @@ Disallow: /admin    ← "não mexa aqui"
 
 ## Robots.txt — Exemplos avançados
 
-<img width="405" height="141" alt="image" src="https://github.com/user-attachments/assets/8a96bc70-bf05-4336-b64e-f4b3bac8bc34" />
+```
+User-agent: *
+Disallow: /super-secret-directory/
+Disallow: /not-a-secret/but-this-is/
+
+Sitemap: http://mywebsite.com/sitemap.xml
+```
 
 O que acontece:
 
@@ -217,7 +228,13 @@ O que acontece:
 - /not-a-secret/arquivo   ✅ indexado
 - /not-a-secret/but-this-is/   ❌ bloqueado
 
-<img width="327" height="143" alt="image" src="https://github.com/user-attachments/assets/d270646e-14f2-4b3e-8623-b2dd3056362e" />
+```
+User-agent: Googlebot
+Allow: /
+
+User-agent: msnbot
+Disallow: /
+```
 
 User-agent: Googlebot
 
@@ -246,7 +263,13 @@ Pro pentester isso é ouro — qualquer ``Disallow`` é uma pista de onde estão
 
 # Bloqueando arquivos por extensão com Regex
 
-<img width="389" height="140" alt="image" src="https://github.com/user-attachments/assets/a0a0da65-f6d2-4be8-9c05-11cf2e632bbb" />
+```
+User-agent: *
+
+Disallow: /*.ini$
+
+Sitemap: http://mywebsite.com/sitemap.xml
+```
 
 > Disallow: /*.ini$
 
